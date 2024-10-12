@@ -17461,6 +17461,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libgui",
+                "libgui_shim",
                 "libui",
                 "libwfdcommonutils",
                 "libwfdconfigutils",
