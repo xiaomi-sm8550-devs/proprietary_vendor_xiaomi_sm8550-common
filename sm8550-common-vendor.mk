@@ -973,7 +973,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.imsrtpservice@3.1 \
     vendor.qti.qccsyshal_aidl-V1-ndk \
     vendor.qti.qccvndhal_aidl-V1-ndk \
-    consumerir.qcom \
     libaudioroute_ext \
     libmiClstc \
     libmiXmlParser \
