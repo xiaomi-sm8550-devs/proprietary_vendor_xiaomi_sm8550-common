@@ -70,6 +70,7 @@ inotify_rm_watch: 1
 # crash dump policy additions
 clock_gettime: 1
 getpid: 1
+getppid: 1
 gettid: 1
 pipe2: 1
 recvmsg: 1
@@ -86,3 +87,10 @@ getegid: 1
 getgroups: 1
 sched_setaffinity: 1
 sched_getaffinity: 1
+
+# to create tombstone's backtrace
+setsockopt: 1
+sendmsg: 1
+recvfrom: 1
+sysinfo: 1
+uname: 1

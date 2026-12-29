@@ -101,6 +101,7 @@
       <VALUE val="0xad000001" name="Fluence_FFECNS"/>
       <VALUE val="0xad000002" name="Audio_Fluence_SMECNS"/>
       <VALUE val="0xad000003" name="Audio_Fluence_Endfire"/>
+      <VALUE val="0xad001a00" name="Audio_Fluence_Endfire_CTS" description="FOR CTS"/>
       <VALUE val="0xad000004" name="Audio_Fluence_Pro"/>
       <VALUE val="0xad000005" name="Voip_Fluence_Pro"/>
       <VALUE val="0xad000006" name="HFP_Sink_Fluence_SMECNS"/>
